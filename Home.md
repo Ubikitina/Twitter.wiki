@@ -1,6 +1,6 @@
-# Welcome to the Twitter wiki!
+# Hello world
 
-Here you will find all my tips and tricks for working with Twitter API and Tweepy.
+Welcome to the Twitter wiki! Here you will find all my tips and tricks for working with Twitter API and Tweepy.
 
 # To start with...
 Useful resources:
