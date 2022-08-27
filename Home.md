@@ -1,0 +1,11 @@
+# Welcome to the Twittter wiki!
+
+Here you will find all my tips and tricks for working with Twitter API.
+
+# To start with...
+Useful resources:
+- Twitter API: [https://developer.twitter.com/en/docs/twitter-api](https://developer.twitter.com/en/docs/twitter-api)
+- Tweepy Documentation: [https://docs.tweepy.org/en/stable/](https://docs.tweepy.org/en/stable/)
+
+# Important notes
+Please, don't lose your mind trying to post twice the same tweet and getting an error message in the second time. Twitter policies don't allow to tweet the same text twice using the API (to avoid spam in their platform). This is why you're getting the error message.
