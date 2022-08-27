@@ -18,5 +18,5 @@ Useful resources:
 - Bearer token: [https://developer.twitter.com/en/docs/authentication/oauth-2-0/bearer-tokens](https://developer.twitter.com/en/docs/authentication/oauth-2-0/bearer-tokens)
 
 # Future lines
-Until a few days ago I had a bot on Twitter that does some very basic actions. I'd like to describe here how I hosted my Python project on Heroku so that the bot was up and running 24/7.
+Until a few days ago I had a bot on Twitter that did some very basic actions under a determined schedule. I'd like to describe here how I hosted my Python project on Heroku so that the bot was up and running 24/7.
 However, as you may know, Heroku is no longer free. Therefore, I have to search another free hosting platform. I am assessing different options, I hope to have news very soon :)
