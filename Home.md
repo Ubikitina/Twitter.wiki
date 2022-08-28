@@ -19,4 +19,5 @@ Useful resources:
 
 # Hosting
 Once the code is developed, especially if the code has scheduled activities, it is necessary to have a server to host the bot so that it can be up and running 24/7. There are different hosting platforms, but in my case, I have used Heroku so far for this purpose. Here is the video that worked for me (in Spanish): [https://www.youtube.com/watch?v=mpMzrDnBMeY](https://www.youtube.com/watch?v=mpMzrDnBMeY)
+
 **Future lines**: As you may know, Heroku is no longer free. Therefore, I have to search another free hosting platform. I am assessing different options, I hope to have news very soon :)
