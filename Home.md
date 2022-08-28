@@ -17,6 +17,6 @@ Useful resources:
 - User access tokens: [https://developer.twitter.com/en/docs/authentication/oauth-1-0a/obtaining-user-access-tokens](https://developer.twitter.com/en/docs/authentication/oauth-1-0a/obtaining-user-access-tokens)
 - Bearer token: [https://developer.twitter.com/en/docs/authentication/oauth-2-0/bearer-tokens](https://developer.twitter.com/en/docs/authentication/oauth-2-0/bearer-tokens)
 
-# Future lines
-Until a few days ago I had a bot on Twitter that did some very basic actions under a determined schedule. I'd like to describe here how I hosted my Python project on Heroku so that the bot was up and running 24/7.
-However, as you may know, Heroku is no longer free. Therefore, I have to search another free hosting platform. I am assessing different options, I hope to have news very soon :)
+# Hosting
+Once the code is developed, especially if the code has scheduled activities, it is necessary to have a server to host the bot so that it can be up and running 24/7. There are different hosting platforms, but in my case, I have used Heroku so far for this purpose. Here is the video that worked for me (in Spanish): [https://www.youtube.com/watch?v=mpMzrDnBMeY](https://www.youtube.com/watch?v=mpMzrDnBMeY)
+**Future lines**: As you may know, Heroku is no longer free. Therefore, I have to search another free hosting platform. I am assessing different options, I hope to have news very soon :)
